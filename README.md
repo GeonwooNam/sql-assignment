@@ -1,5 +1,7 @@
 # Olist 인사이트 셀프체크
 
+📄 **[과제 명세 (PDF)](Olist_과제_명세.pdf)** · [채점 기준 (PDF)](<채점기준 (수정).pdf>) · [셀프체크 사이트](https://sql-assignment-kpsxcjk88vahjhn9js47ft.streamlit.app/)
+
 YBIGTA SQL 3주차 과제용 셀프체크 도구. 학회원이 쿼리 · 실행 결과 · 인사이트를 넣으면
 GPT-5.6 Terra가 루브릭에 따라 점수와 구체적 피드백을 준다.
 
