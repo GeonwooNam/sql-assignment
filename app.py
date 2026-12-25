@@ -53,7 +53,7 @@ MAX_CALLS_PER_SESSION = 20
 
 # 제출 로그. Streamlit Cloud 에서는 프로세스가 하나라 여러 학회원의 제출이 이 파일에
 # 함께 쌓이지만, **재배포·리부트 때 사라진다.** 영구 보존이 필요하면 secrets 에
-# LOG_WEBHOOK_URL 을 넣어 Google Sheets 등으로 함께 흘려보낸다. (README 참고)
+# LOG_WEBHOOK_URL 을 넣어 Google Sheets 등으로 함께 흘려보낸다. (docs/운영_가이드.md 참고)
 LOG_PATH = Path(__file__).parent / "submissions.jsonl"
 # 웹훅 전송이 실패하면 여기에 마지막 실패를 남긴다. 성공하면 지워진다.
 WEBHOOK_ERR_PATH = Path(__file__).parent / ".webhook_error"
@@ -691,7 +691,7 @@ if st.session_state.admin_ok:
             "- 12시간 이상 방치되어 잠들었다 깨어날 때 (keep-awake 워크플로가 막고 있음)\n"
             "- 플랫폼 자체 재시작\n\n"
             "**가끔 CSV 를 내려받아 두세요.** 위 상황이 예상되면 그 전에 먼저 받으시고요. "
-            "자동으로 남기고 싶으면 `LOG_WEBHOOK_URL` 을 설정하면 됩니다 (README 참고)."
+            "자동으로 남기고 싶으면 `LOG_WEBHOOK_URL` 을 설정하면 됩니다 (docs/운영_가이드.md 참고)."
         )
     elif WEBHOOK_ERR_PATH.exists():
         st.error(
